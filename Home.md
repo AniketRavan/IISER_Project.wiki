@@ -25,11 +25,10 @@ Mean pixel intensity in ROIs of dimensions 150 x 150 (pixels) were analysed over
 
 The deviation of each of these mean intensities from their mean has been plotted below for four different positions on the sample:
 
-<img src="https://raw.githubusercontent.com/AniketRavan/IISER_Project/01fbd4b4a08d0b4094adb75a0037a2d27e0fdeb7/40x-dic-egfp-pc12-ngfxy01c2.tif.jpg" width="430" height="310"> <img src="https://github.com/AniketRavan/IISER_Project/blob/Images/40x-dic-egfp-pc12-ngfxy02c2.tif.jpg?raw=true" width="430" height="310"> 
+<img src="https://github.com/AniketRavan/IISER_Project/blob/Images/40x-dic-egfp-pc12-ngfxy01c2.tif.jpg?raw=true" width="430" height="310"> <img src="https://github.com/AniketRavan/IISER_Project/blob/Images/40x-dic-egfp-pc12-ngfxy02c2.tif.jpg?raw=true" width="430" height="310"> 
 
 <img src="https://github.com/AniketRavan/IISER_Project/blob/Images/40x-dic-egfp-pc12-ngfxy06c2.tif.jpg?raw=true" width="450" height="320"> <img src="https://github.com/AniketRavan/IISER_Project/blob/Images/40x-dic-egfp-pc12-ngfxy07c2.tif.jpg?raw=true" width="430" height="310"> 
 
 
 The plots show that intensities do not change significantly between frames
-
 
