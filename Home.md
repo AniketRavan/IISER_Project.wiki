@@ -1,0 +1,35 @@
+# Cell Edge Detection in Fluorescent Images
+Task: Detecting edges of cells in fluorescent images. Currently, two approaches are being investigated. 
+ 1. Otsu's Algorithm and Edge Detection Algorithms
+ 2. Using a Standard Deviation Filter 
+
+All codes have been written in MATLAB (R2015b)
+
+## Otsu's Algorithm and Edge Detection Algorithms
+The *im2bw* function is used, where the argument for threshold is generated using [Otsu's Algorithm](https://en.wikipedia.org/wiki/Otsu%27s_method) using *graythresh* function.
+The edges lack accuracy and exclude some portion along the circumference of the cell. Similar attempts were also made using *Canny*, *Sobel* and *Prewitt* edge-detection algorithms. In this case the algorithms either catch noise from the background or fail to detect a continuous edge. In the former situation, the *bwareaopen* suffices to get rid of unwanted blobs of sizes smaller than the cell. However, to obtain a continuous edge, it becomes necessary to dilate the image which adds an error that is difficult to quantify. Also, at times, the edge merges with the noisy blobs, deforming the contour of the cell.
+
+Possible solution: Use of thinning/opening/erosion. (Yet to be explored)
+
+## Using a Standard Deviation Filter 
+A standard deviation filter was run through the image to enhance intensity of regions in the image having a significant variation of neighbourhood intensity. This image with an 'enhanced contrast' was then used to obtain a black and white image using Otsu's algorithm as described previously.
+
+
+Once the cell is detected, its area, perimeter and circularity can be found using the *regionprops* function. 
+
+
+# Background Characterisation
+Image intensity was scaled from 0 to 1.
+Mean pixel intensity in ROIs of dimensions 150 x 150 (pixels) were analysed over time.
+<img src="https://github.com/AniketRavan/IISER-Pune/blob/Images/ROI.jpg?raw=true">
+
+The deviation of each of these mean intensities from their mean has been plotted below for four different positions on the sample:
+
+<img src="https://raw.githubusercontent.com/AniketRavan/IISER-Pune/01fbd4b4a08d0b4094adb75a0037a2d27e0fdeb7/40x-dic-egfp-pc12-ngfxy01c2.tif.jpg" width="430" height="310"> <img src="https://github.com/AniketRavan/IISER-Pune/blob/Images/40x-dic-egfp-pc12-ngfxy02c2.tif.jpg?raw=true" width="430" height="310"> 
+
+<img src="https://github.com/AniketRavan/IISER-Pune/blob/Images/40x-dic-egfp-pc12-ngfxy06c2.tif.jpg?raw=true" width="450" height="320"> <img src="https://github.com/AniketRavan/IISER-Pune/blob/Images/40x-dic-egfp-pc12-ngfxy07c2.tif.jpg?raw=true" width="430" height="310"> 
+
+
+The plots show that intensities do not change significantly between frames
+
+
