@@ -6,6 +6,7 @@ Task: Detecting edges of cells in fluorescent images. Currently, two approaches 
 All codes have been written in MATLAB (R2015b)
 
 ## Otsu's Algorithm and Edge Detection Algorithms
+![Edges using Otsu's Algorithm](https://github.com/AniketRavan/IISER_Project/blob/Images/Otsu.jpg?raw=true)
 The *im2bw* function is used, where the argument for threshold is generated using [Otsu's Algorithm](https://en.wikipedia.org/wiki/Otsu%27s_method) using *graythresh* function.
 The edges lack accuracy and exclude some portion along the circumference of the cell. Similar attempts were also made using *Canny*, *Sobel* and *Prewitt* edge-detection algorithms. In this case the algorithms either catch noise from the background or fail to detect a continuous edge. In the former situation, the *bwareaopen* suffices to get rid of unwanted blobs of sizes smaller than the cell. However, to obtain a continuous edge, it becomes necessary to dilate the image which adds an error that is difficult to quantify. Also, at times, the edge merges with the noisy blobs, deforming the contour of the cell.
 
