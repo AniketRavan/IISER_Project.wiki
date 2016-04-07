@@ -16,6 +16,7 @@ Attempts were made to smooth the edges using morphological operations like *imop
 ## Using a Standard Deviation Filter 
 
 A standard deviation filter was run through the image to enhance intensity of regions in the image having a significant variation of neighbourhood intensity. This image with an 'enhanced contrast' was then used to obtain a black and white image using Otsu's algorithm as described previously.
+![Edge using Standard deviation filter](https://github.com/AniketRavan/IISER_Project/blob/Images/Standard_Deviation.jpg?raw=true)
 
 
 Once the cell is detected, its area, perimeter and circularity can be found using the *regionprops* function. 
