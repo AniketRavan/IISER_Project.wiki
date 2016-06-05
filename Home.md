@@ -37,5 +37,7 @@ The deviation of each of these mean intensities from their mean has been plotted
 The plots show that intensities do not change significantly between frames
 
 Fractal Analysis of Images:
-The branched nature of the neurites resembles fractal nature, which calls upon the inspection of fractal dimension of the contour of the cells. The MATLAB [code](http://in.mathworks.com/matlabcentral/fileexchange/15918-hausdorff-dimension-by-the-box-counting-method) was tested on objects with known fractal dimension as shown below:
+The branched nature of the neurites resembles fractal nature, which calls upon the inspection of fractal dimension of the contour of the cells. The MATLAB [code](http://in.mathworks.com/matlabcentral/fileexchange/15918-hausdorff-dimension-by-the-box-counting-method) was tested on objects with known fractal dimension.
+The Koch's snowflake (and its variations) was generated using the following algorithm in MATLAB:
+
 
