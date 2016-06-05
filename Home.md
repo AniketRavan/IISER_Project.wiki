@@ -47,3 +47,7 @@ However, similar measures on circles/squares elicited unexpected results. Not on
 Following this observation, images were generated keeping the proportion of these objects constant and varying the overall size of the image. The results were still inconsistent, rendering the function unusable for our dataset.
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes.PNG)
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes1.PNG)
+
+# Cellular Potts Model
+In order to model the event of neurite outgrowth, the Cellular Potts model is currently being explored. 
+The energy of the cell is modelled based on its mechanical properties. At present, the Hamiltonian of the cell is assumed to be quadratic in its area and quadratic in its perimeter. In order to initiate neurite outgrowth, a dependence on the local radius of curvature is necessary to be established, where a smaller radius of curvature would decrease the total energy (initiating outgrowth) until the increase in energy due to its increasing area and circumference takes over.
