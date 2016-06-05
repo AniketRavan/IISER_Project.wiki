@@ -1,4 +1,4 @@
-# Cell Edge Detection in Fluorescent Images
+![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch_Algorithm.png)# Cell Edge Detection in Fluorescent Images
 Task: Detecting edges of cells in fluorescent images. Currently, two approaches are being investigated. 
  1. Otsu's Algorithm and Edge Detection Algorithms
  2. Using a Standard Deviation Filter 
