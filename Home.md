@@ -41,3 +41,6 @@ The branched nature of the neurites resembles fractal nature, which calls upon t
 The Koch's snowflake (and its variations) was generated using MATLAB. The following image depicts an iteration of the algorithm:
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch_Algorithm.png)
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch's%20Snowflake.png)
+The Hausdorff dimension was found to be close to the reported theoretical value.
+However, similar measures on circles/squares elicited unexpected results. Not only was their Hausdorff dimension significantly different from that expected (2 for a filled object and 1 for its boundary), but it also depended on the area occupied by the object in the image. 
+![](https://github.com/AniketRavan/IISER_Project/blob/Images/HaussfdorffSquareCircleScale.png)
