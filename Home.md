@@ -1,4 +1,4 @@
-![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch_Algorithm.png)# Cell Edge Detection in Fluorescent Images
+# Cell Edge Detection in Fluorescent Images
 Task: Detecting edges of cells in fluorescent images. Currently, two approaches are being investigated. 
  1. Otsu's Algorithm and Edge Detection Algorithms
  2. Using a Standard Deviation Filter 
@@ -39,5 +39,5 @@ The plots show that intensities do not change significantly between frames
 Fractal Analysis of Images:
 The branched nature of the neurites resembles fractal nature, which calls upon the inspection of fractal dimension of the contour of the cells. The MATLAB [code](http://in.mathworks.com/matlabcentral/fileexchange/15918-hausdorff-dimension-by-the-box-counting-method) was tested on objects with known fractal dimension.
 The Koch's snowflake (and its variations) was generated using the following algorithm in MATLAB:
-
+![](![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch_Algorithm.png))
 
