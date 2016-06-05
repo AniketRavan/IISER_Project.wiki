@@ -44,3 +44,6 @@ The Koch's snowflake (and its variations) was generated using MATLAB. The follow
 The Hausdorff dimension was found to be close to the reported theoretical value.
 However, similar measures on circles/squares elicited unexpected results. Not only was their Hausdorff dimension significantly different from that expected (2 for a filled object and 1 for its boundary), but it also depended on the area occupied by the object in the image. 
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HaussfdorffSquareCircleScale.png)
+Following this observation, images were generated keeping the proportion of these objects constant and varying the overall size of the image. The results were still inconsistent, rendering the function unusable for our dataset.
+![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes.PNG)
+![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes1.PNG)
