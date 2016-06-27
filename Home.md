@@ -53,7 +53,7 @@ where the arguments of sine and cosine are written in degrees.
 
 However, similar measures on circles/squares elicited unexpected results. Not only was their Hausdorff dimension significantly different from that expected (2 for a filled object and 1 for its boundary), but it also depended on the area occupied by the object in the image. 
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HaussfdorffSquareCircleScale.png)
-Following this observation, images were generated keeping the proportion of these objects constant and varying the overall size of the image. The results were still inconsistent, rendering the function unusable for our dataset.
+Following this observation, images were generated keeping the proportion of these objects constant and varying the overall size of the image. The results were still inconsistent (illustrated in the figures below), rendering the function unusable for our dataset.
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes.PNG)
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes1.PNG)
 
