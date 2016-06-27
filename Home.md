@@ -57,7 +57,7 @@ Following this observation, images were generated keeping the proportion of thes
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes.PNG)
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes1.PNG)
 
-(The 
+(The figures adjacent to the bar graphs correspond to the first, fifth and seventh bars).
 
 # Cellular Potts Model
 In order to model the event of neurite outgrowth, the Cellular Potts model is currently being explored. 
