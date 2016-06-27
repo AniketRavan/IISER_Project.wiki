@@ -46,6 +46,7 @@ In the figure above AB is a side of one of the equilateral triangles in the ith 
 The algorithm finds point P such that points P, O and O' form an equilateral triangle. 
 
 ![equation](http://www.sciweavers.org/upload/Tex2Img_1467015649/render.png), 
+
 where the arguments of sine and cosine are written in degrees.
 
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch's%20Snowflake.png)
