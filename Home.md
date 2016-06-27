@@ -45,7 +45,7 @@ The [Koch Snowflake](http://mathworld.wolfram.com/KochSnowflake.html) is built b
 In the figure above AB is a side of one of the equilateral triangles in the ith iterations. Point O is such that AO = (1/3) x AB
 s = (1/3) x AB.
 The algorithm finds point P such that points P, O and O' form an equilateral triangle. 
-P = O + [**s**cos(\theta + 60)] + *i*[**s**sin(\theta + 60)], where the arguments of sine and cosine are written in degrees.
+![equation](http://www.sciweavers.org/free-online-latex-equation-editor), where the arguments of sine and cosine are written in degrees.
 
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch's%20Snowflake.png)
 
