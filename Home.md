@@ -41,7 +41,9 @@ The deviation of each of these mean intensities from their mean has been plotted
 The plots show that intensities do not change significantly between frames
 
 # Fractal Analysis of Images:
-The branched nature of the neurites resembles fractal nature, which calls upon the inspection of fractal dimension of the contour of the cells. The MATLAB [code](http://in.mathworks.com/matlabcentral/fileexchange/15918-hausdorff-dimension-by-the-box-counting-method) was tested on objects with known fractal dimension.
+[MATLAB code (1)](https://github.com/AniketRavan/IISER_Project/blob/master/koch.m), [MATLAB code (2)](https://github.com/AniketRavan/IISER_Project/blob/master/koch_Implementation.m)
+
+The branched nature of the neurites resembles fractal nature, which calls upon the inspection of fractal dimension of the contour of the cells. The MATLAB [code](http://in.mathworks.com/matlabcentral/fileexchange/15918-hausdorff-dimension-by-the-box-counting-method) for measuring Hausdorrf dimension was tested on objects with known fractal dimension.
 The Koch's snowflake (and its variations) was generated using MATLAB. The following image depicts an iteration of the algorithm:
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch_Algorithm.png)
 The algorithm is implemented in complex space for a higher efficiency.
@@ -52,6 +54,8 @@ The algorithm finds point P such that points P, O and O' form an equilateral tri
 ![equation](http://www.sciweavers.org/upload/Tex2Img_1467015649/render.png), 
 
 where the arguments of sine and cosine are written in degrees.
+
+*MATLAB Code (1) is a function that iterates the algorithm described above. MATLAB Code (2) runs this function over a given initial configuration. An initial configuration of an equilateral triangle generates a Koch Snowflake. The code works for initial configurations that represent either open or close geometrical objects. The variable* **init** * is used to initiate the configuration. It is a vector with each entry (a complex number) representing the vertex of the initial configuration, written in cyclic order as seen in a complex plane. The object is closed if the last entry is the same as the first entry.*
 
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch's%20Snowflake.png)
 
