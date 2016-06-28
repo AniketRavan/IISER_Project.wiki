@@ -24,6 +24,7 @@ Once the cell is detected, its area, perimeter and circularity can be found usin
 
 # Background Characterisation
 [MATLAB code](https://github.com/AniketRavan/IISER_Project/blob/master/Background.m)
+
 *The code is written for TIF stacks. For every stack, the user is prompted to crop a square shaped region in the image that represents the background. The user is expected to select click points in the order xmin, xmax, ymin, ymax (each representing the minimum and maximum co-ordinates on the square - vertices of the square).*
 Image intensity was scaled from 0 to 1.
 Mean pixel intensity in ROIs of dimensions 150 x 150 (pixels) were analysed over time.
