@@ -89,3 +89,5 @@ A thread is looped in the shape of a square and placed over a thin soap film. Th
 A Hamiltonian is constructed accordingly. In order to model the boundary as an in-extensible thread, its Young's modulus is assigned a high value. 
 
 ![Hamiltonian](http://www.sciweavers.org/upload/Tex2Img_1467197352/render.png)
+
+Here, Aeq and Leq are the equilibrium area and length of the circumference. In order to avoid errors due to the discrete nature of images, a circle having the same perimeter as the square is generated and its area is assigned to *Aeq*, while its perimeter is assigned to *Leq* using the *regionprops* function in MATLAB.
