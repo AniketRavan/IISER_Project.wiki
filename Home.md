@@ -94,7 +94,7 @@ Here, Aeq and Leq are the equilibrium area and length of the circumference. In o
 
 The program was run for 4 hours with **Temperature** = 500, **k1** = 1, **k2** = 500. The following figures are snapshots from the corresponding video generated:
 
-
+![0](https://github.com/AniketRavan/IISER_Project/blob/Images/Potts0.PNG)
 ![1](https://github.com/AniketRavan/IISER_Project/blob/Images/Potts1.PNG)
 ![2](https://github.com/AniketRavan/IISER_Project/blob/Images/Potts2.PNG)
 ![3](https://github.com/AniketRavan/IISER_Project/blob/Images/Potts3.PNG)
