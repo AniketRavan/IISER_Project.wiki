@@ -81,6 +81,7 @@ The MATLAB code to implement the Potts model can be found here: [Cellular Potts 
 *The function Potts_fine runs the Metropolis Algorithm as dictated by the Potts model based on the pre-defined Hamiltonian. The Hamiltonian is initiated at every iteration by the variables H and H1 (Hamiltonian before and after the update respectively). The arguments of the function are* **Temperature** *(reflecting the extent of stochastic nature of the simulations),* **k1** *(depending the directly on the surface tension),* **k2** *(the young's modulus of the boundary of the object) and iterations (number of iterations). The arguments may have to be modified/added with modifications in the Hamiltonian.*
 
 *The function generates a video with the frames capturing every 20th iteration of the run. Similarly, plots of the Hamiltonian, Circumference and Area are also generated. The video and the figures are saved with the title Temperature_k1_k2.*
+Here's a sample test of the code for different parameters: [Sample_test](https://github.com/AniketRavan/IISER_Project/blob/master/Potts_Iterations.m)
 
 The code is tested on the following event:
 
