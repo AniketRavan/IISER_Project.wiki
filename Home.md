@@ -44,7 +44,10 @@ The plots show that intensities do not change significantly between frames
 [MATLAB code (1)](https://github.com/AniketRavan/IISER_Project/blob/master/koch.m), [MATLAB code (2)](https://github.com/AniketRavan/IISER_Project/blob/master/koch_Implementation.m)
 
 The branched nature of the neurites resembles fractal nature, which calls upon the inspection of fractal dimension of the contour of the cells. The MATLAB [code](http://in.mathworks.com/matlabcentral/fileexchange/15918-hausdorff-dimension-by-the-box-counting-method) for measuring Hausdorrf dimension was tested on objects with known fractal dimension.
-The Koch's snowflake (and its variations) was generated using MATLAB. The following image depicts an iteration of the algorithm:
+The Koch snowflake (and its variations) was generated using MATLAB.
+
+## Generating Koch Snowflake ##
+The following image depicts an iteration of the algorithm:
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch_Algorithm.png)
 The algorithm is implemented in complex space for a higher efficiency.
 The [Koch Snowflake](http://mathworld.wolfram.com/KochSnowflake.html) is built by starting with an equilateral triangle, removing the inner third of each side, building another equilateral triangle (without it's base) at the location where the side was removed. This process is repeated indefinitely. 
