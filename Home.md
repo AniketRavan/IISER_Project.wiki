@@ -71,7 +71,7 @@ The following figure shows trends in the dimension of Koch Snowflake with iterat
 
 These trends are generated using the following MATLAB code:
 [code](https://github.com/AniketRavan/IISER_Project/blob/master/Trends_HD_Dimensions.m)
-In order to use this code, the user is advised to load a[MATLAB data file](https://github.com/AniketRavan/IISER_Project/blob/master/Trends_HD_Dimensions.mat) which contains results obtained after running the code to generate the Koch snowflake in the form of a MATLAB cell of length 9 (**iter**).
+In order to use this code, the user is expected to load a [MATLAB data file](https://github.com/AniketRavan/IISER_Project/blob/master/Trends_HD_Dimensions.mat) which contains results obtained after running the code to generate the Koch snowflake in the form of a MATLAB cell of length 9 (**iter**). The nth entry in **iter** carries the position of vertices of the Koch Snowflake in the nth iteration.
  
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HaussfdorffSquareCircleScale.png)
 Following this observation, images were generated keeping the proportion of these objects constant and varying the overall size of the image, hoping that they would have the same measure of Hausdorff dimension calculated using the code. The results were still inconsistent (illustrated in the figures below), rendering the function unusable for our dataset.
