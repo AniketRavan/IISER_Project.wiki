@@ -62,14 +62,14 @@ where the arguments of sine and cosine are written in degrees.
 
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch's%20Snowflake.png)
 
-### Box Counting Method for measuring Hausdorrf Dimension of objects with known fractal numbers: ###
-However, similar measures on circles/squares elicited unexpected results. Not only was their Hausdorff dimension significantly different from that expected (2 for a filled object and 1 for its boundary), but it also depended on the area occupied by the object in the image. 
+### Box Counting Method for measuring Hausdorff Dimension of objects with known fractal numbers: ###
+Measures of the Hausdorff dimension on the Koch Snowflake and on circles/squares elicited unexpected results. Not only was their Hausdorff dimension significantly different from that expected (2 for a filled object and 1 for its boundary in case of circles and squares), but it also depended on the area occupied by the object in the image. 
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HaussfdorffSquareCircleScale.png)
-Following this observation, images were generated keeping the proportion of these objects constant and varying the overall size of the image. The results were still inconsistent (illustrated in the figures below), rendering the function unusable for our dataset.
+Following this observation, images were generated keeping the proportion of these objects constant and varying the overall size of the image, hoping that they would have the same measure of Hausdorff dimension calculated using the code. The results were still inconsistent (illustrated in the figures below), rendering the function unusable for our dataset.
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes.PNG)
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes1.PNG)
 
-(The figures adjacent to the bar graphs correspond to the first, fifth and seventh bars).
+(The three figures above the bar graphs correspond to the first, fifth and seventh bars).
 
 # Cellular Potts Model
 In order to model the event of neurite outgrowth, the Cellular Potts model is currently being explored. 
