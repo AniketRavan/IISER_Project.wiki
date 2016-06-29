@@ -60,7 +60,7 @@ where the arguments of sine and cosine are written in degrees.
 
 *MATLAB Code (1) is a function that iterates the algorithm described above. MATLAB Code (2) runs this function over a given initial configuration. An initial configuration of an equilateral triangle generates a Koch Snowflake. The code works for initial configurations that represent either open or close geometrical objects. The variable* **init** *is used to initiate the configuration. It is a vector with each entry (a complex number) representing the vertex of the initial configuration, written in cyclic order as seen in a complex plane. The object is closed if the last entry is the same as the first entry.*
 
-![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch's%20Snowflake.png)
+![](https://github.com/AniketRavan/IISER_Project/blob/Images/HausTriBW.jpg)
 
 ### Box Counting Method for measuring Hausdorff Dimension of objects with known fractal numbers: ###
 Measures of the Hausdorff dimension on the Koch Snowflake and on circles/squares elicited unexpected results. Not only was their Hausdorff dimension significantly different from that expected (1.26 for the snowflake; 2 for a filled object and 1 for its boundary in case of circles and squares), but it also depended on the area occupied by the object in the image.
