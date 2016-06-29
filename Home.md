@@ -73,4 +73,9 @@ Following this observation, images were generated keeping the proportion of thes
 
 # Cellular Potts Model
 In order to model the event of neurite outgrowth, the Cellular Potts model is currently being explored. 
-The energy of the cell is modelled based on its mechanical properties. At present, the Hamiltonian of the cell is assumed to be quadratic in its area and quadratic in its perimeter. In order to initiate neurite outgrowth, a dependence on the local radius of curvature is necessary to be established, where a smaller radius of curvature would decrease the total energy (initiating outgrowth) until the increase in energy due to its increasing area and circumference takes over.
+The energy of the cell is modelled based on its mechanical properties. At present, the Hamiltonian of the cell is assumed to be quadratic in its area and in its perimeter. In order to initiate neurite outgrowth, a dependence on the local radius of curvature would necessary to be established, where a smaller radius of curvature would decrease the total energy (initiating outgrowth) until the increase in energy due to its increasing area and circumference takes over.
+
+### Testing the MATLAB Code: ###
+The MATLAB code to implement the Potts model can be found here: [Cellular Potts Model](https://github.com/AniketRavan/IISER_Project/blob/master/Potts_fine.m)
+
+*The function Potts_fine runs the Metropolis Algorithm as dictated by the Potts model based on the pre-defined Hamiltonian. The Hamiltonian is initiated at every iteration by the variables H and H1 (Hamiltonian before and after the update respectively). The arguments of the function are Temperature (reflecting the extent of stochastic nature of the simulations), k1 (depending the directly on the surface tension), k2 (the young's modulus of the boundary of the object) and iterations (number of iterations).*
