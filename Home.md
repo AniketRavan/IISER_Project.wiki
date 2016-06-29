@@ -93,6 +93,8 @@ A Hamiltonian is constructed accordingly. In order to model the boundary as an i
 Here, Aeq and Leq are the equilibrium area and length of the circumference. In order to avoid errors due to the discrete nature of images, a circle having the same perimeter as the square is generated and its area is assigned to *Aeq*, while its perimeter is assigned to *Leq* using the *regionprops* function in MATLAB.
 
 The program was run for 4 hours with **Temperature** = 500, **k1** = 1, **k2** = 500. The following figures are snapshots from the corresponding video generated:
+
+
 ![1](https://github.com/AniketRavan/IISER_Project/blob/Images/Potts1.PNG)
 ![2](https://github.com/AniketRavan/IISER_Project/blob/Images/Potts2.PNG)
 ![3](https://github.com/AniketRavan/IISER_Project/blob/Images/Potts3.PNG)
