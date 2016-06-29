@@ -63,7 +63,16 @@ where the arguments of sine and cosine are written in degrees.
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch's%20Snowflake.png)
 
 ### Box Counting Method for measuring Hausdorff Dimension of objects with known fractal numbers: ###
-Measures of the Hausdorff dimension on the Koch Snowflake and on circles/squares elicited unexpected results. Not only was their Hausdorff dimension significantly different from that expected (2 for a filled object and 1 for its boundary in case of circles and squares), but it also depended on the area occupied by the object in the image. 
+Measures of the Hausdorff dimension on the Koch Snowflake and on circles/squares elicited unexpected results. Not only was their Hausdorff dimension significantly different from that expected (1.26 for the snowflake; 2 for a filled object and 1 for its boundary in case of circles and squares), but it also depended on the area occupied by the object in the image.
+
+The following figure shows trends in the dimension of Koch Snowflake with iterations. The dimension converges to a value near 1.3 on account of the discreteness of the image. Nevertheless, the value does not match the theoretical value of 1.26
+
+![Trends Snowflake](https://github.com/AniketRavan/IISER_Project/blob/Images/Trends_Dimension_Snowflake.jpg)
+
+These trends are generated using the following MATLAB code:
+[code](https://github.com/AniketRavan/IISER_Project/blob/master/Trends_HD_Dimensions.m)
+In order to use this code, the user is advised to load a[MATLAB data file](https://github.com/AniketRavan/IISER_Project/blob/master/Trends_HD_Dimensions.mat) which contains results obtained after running the code to generate the Koch snowflake in the form of a MATLAB cell of length 9 (**iter**).
+ 
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HaussfdorffSquareCircleScale.png)
 Following this observation, images were generated keeping the proportion of these objects constant and varying the overall size of the image, hoping that they would have the same measure of Hausdorff dimension calculated using the code. The results were still inconsistent (illustrated in the figures below), rendering the function unusable for our dataset.
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes.PNG)
