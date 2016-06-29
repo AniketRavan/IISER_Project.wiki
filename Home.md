@@ -46,7 +46,7 @@ The plots show that intensities do not change significantly between frames
 The branched nature of the neurites resembles fractal nature, which calls upon the inspection of fractal dimension of the contour of the cells. The MATLAB [code](http://in.mathworks.com/matlabcentral/fileexchange/15918-hausdorff-dimension-by-the-box-counting-method) for measuring Hausdorrf dimension was tested on objects with known fractal dimension.
 The Koch snowflake (and its variations) was generated using MATLAB.
 
-## Generating Koch Snowflake ##
+### Generating Koch Snowflake ###
 The following image depicts an iteration of the algorithm:
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch_Algorithm.png)
 The algorithm is implemented in complex space for a higher efficiency.
@@ -62,6 +62,7 @@ where the arguments of sine and cosine are written in degrees.
 
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/Koch's%20Snowflake.png)
 
+### Box Counting Method for measuring Hausdorrf Dimension of objects with known fractal numbers: ###
 However, similar measures on circles/squares elicited unexpected results. Not only was their Hausdorff dimension significantly different from that expected (2 for a filled object and 1 for its boundary), but it also depended on the area occupied by the object in the image. 
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HaussfdorffSquareCircleScale.png)
 Following this observation, images were generated keeping the proportion of these objects constant and varying the overall size of the image. The results were still inconsistent (illustrated in the figures below), rendering the function unusable for our dataset.
