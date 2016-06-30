@@ -1,4 +1,3 @@
-# Fractal Analysis of Images:
 [MATLAB code (1)](https://github.com/AniketRavan/IISER_Project/blob/master/koch.m), [MATLAB code (2)](https://github.com/AniketRavan/IISER_Project/blob/master/koch_Implementation.m)
 
 The branched nature of the neurites resembles fractal nature, which calls upon the inspection of fractal dimension of the contour of the cells. The MATLAB [code](http://in.mathworks.com/matlabcentral/fileexchange/15918-hausdorff-dimension-by-the-box-counting-method) for measuring Hausdorrf dimension was tested on objects with known fractal dimension.
