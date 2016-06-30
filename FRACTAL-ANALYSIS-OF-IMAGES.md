@@ -24,7 +24,7 @@ Measurement of Hausdorff dimension of imaging data did not elicit interesting re
 
 Four of the frames captured from the video are depicted below:
 
-![1](https://github.com/AniketRavan/IISER_Project/blob/Images/Neurites2.PNG) ![1](https://github.com/AniketRavan/IISER_Project/blob/Images/Neurites3.PNG) ![3](https://github.com/AniketRavan/IISER_Project/blob/Images/Neurites4.PNG)
+![1](https://github.com/AniketRavan/IISER_Project/blob/Images/Neurites2.PNG) ![1](https://github.com/AniketRavan/IISER_Project/blob/Images/Neurites3.PNG) 
 
 The figure below shows the output of this measurement:
 
