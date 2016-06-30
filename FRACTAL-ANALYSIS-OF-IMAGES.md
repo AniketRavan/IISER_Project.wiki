@@ -19,8 +19,18 @@ where the arguments of sine and cosine are written in degrees.
 
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HausTriBW.jpg)
 
-### Box Counting Method for measuring Hausdorff Dimension of objects with known fractal numbers: ###
-Measures of the Hausdorff dimension on the Koch Snowflake and on circles/squares elicited unexpected results. Not only was their Hausdorff dimension significantly different from that expected (1.26 for the snowflake; 2 for a filled object and 1 for its boundary in case of circles and squares), but it also depended on the area occupied by the object in the image.
+### Box Counting Method for measuring Hausdorff Dimension: ###
+Measurement of Hausdorff dimension of imaging data did not elicit interesting results. In the absence of an accurate code to detect edges of cells in the DIC data, cell-boundaries were drawn manually at an interval of one hour to obtain black and white images. The MATLAB [code](https://github.com/AniketRavan/IISER_Project/blob/master/hausDim.m) for measuring Hausdorff dimension (found [online](http://in.mathworks.com/matlabcentral/fileexchange/15918-hausdorff-dimension-by-the-box-counting-method)) was used on these binary images.
+
+Four of the frames captured from the video are depicted below:
+
+![1](https://github.com/AniketRavan/IISER_Project/blob/Images/Neurites2.PNG) ![1](https://github.com/AniketRavan/IISER_Project/blob/Images/Neurites3.PNG) ![3](https://github.com/AniketRavan/IISER_Project/blob/Images/Neurites4.PNG)
+
+The figure below shows the output of this measurement:
+
+![Hausdorff Cells](https://github.com/AniketRavan/IISER_Project/blob/Images/Hausdorf_Cells.jpg)
+
+Measures of the Hausdorff dimension on the Koch Snowflake and on circles/squares gave unexpected results. Not only was their Hausdorff dimension significantly different from that expected (1.26 for the snowflake; 2 for a filled object and 1 for its boundary in case of circles and squares), but it also depended on the area occupied by the object in the image.
 
 The following figure shows trends in the dimension of Koch Snowflake with iterations. The dimension converges to a value near 1.3 on account of the discreteness of the image. Nevertheless, the value does not match the theoretical value of 1.26
 
@@ -36,3 +46,5 @@ Following this observation, images were generated keeping the proportion of thes
 ![](https://github.com/AniketRavan/IISER_Project/blob/Images/HDVaryingSizes1.PNG)
 
 (The three figures above the bar graphs correspond to the first, fifth and seventh bars).
+
+
