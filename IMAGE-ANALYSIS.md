@@ -3,7 +3,6 @@ Task: Detecting edges of cells in fluorescent images. Currently, two approaches 
  1. Otsu's Algorithm and Edge Detection Algorithms
  2. Using a Standard Deviation Filter ([MATLAB code](https://github.com/AniketRavan/IISER_Project/blob/Images/Cell_Edges.m))
 
-All codes have been written in MATLAB (R2015b)
 
 ## Otsu's Algorithm and Edge Detection Algorithms
 ![Edges using Otsu's Algorithm](https://github.com/AniketRavan/IISER_Project/blob/Images/Otsu.jpg?raw=true)
