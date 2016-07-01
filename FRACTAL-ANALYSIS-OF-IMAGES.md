@@ -22,7 +22,7 @@ where the arguments of sine and cosine are written in degrees.
 ### Box Counting Method for measuring Hausdorff Dimension: ###
 Measurement of Hausdorff dimension of imaging data did not elicit interesting results. In the absence of an accurate code to detect edges of cells in the DIC data, cell-boundaries were drawn manually at an interval of one hour to obtain black and white images. The MATLAB [code](https://github.com/AniketRavan/IISER_Project/blob/master/hausDim.m) for measuring Hausdorff dimension (found [online](http://in.mathworks.com/matlabcentral/fileexchange/15918-hausdorff-dimension-by-the-box-counting-method)) was used on these binary images.
 
-Four of the frames captured from the video are depicted below:
+Two of the frames captured from the video are depicted below:
 
 ![1](https://github.com/AniketRavan/IISER_Project/blob/Images/Neurites2.PNG) ![1](https://github.com/AniketRavan/IISER_Project/blob/Images/Neurites3.PNG) 
 
